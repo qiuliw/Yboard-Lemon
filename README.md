@@ -1,14 +1,15 @@
 # Yboard-workspace
 
-Yboard 生态顶仓：钉住面板 / 客户端 / SDK，并跟踪实施计划。
+Yboard 生态顶仓：钉住面板 / 客户端版本，并跟踪实施计划。
 
 ## 仓库
 
 | 目录 | 说明 |
 |------|------|
 | [Yboard](https://github.com/qiuliw/Yboard) | 面板（基于 Xboard） |
-| [Lemon](https://github.com/qiuliw/Lemon) | 客户端（基于 Orange） |
-| [flutter_yboard_sdk](https://github.com/qiuliw/flutter_yboard_sdk) | 面板 SDK |
+| [Lemon](https://github.com/qiuliw/Lemon) | 客户端（基于 Orange；内含 `flutter_yboard_sdk` 子模块） |
+
+SDK 单独仓库：[flutter_yboard_sdk](https://github.com/qiuliw/flutter_yboard_sdk)（由 Lemon 跟踪，不在本仓重复钉版本）。
 
 ## 定案摘要
 

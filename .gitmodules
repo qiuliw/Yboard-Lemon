@@ -4,6 +4,3 @@
 [submodule "Lemon"]
 	path = Lemon
 	url = git@github.com:qiuliw/Lemon.git
-[submodule "flutter_yboard_sdk"]
-	path = flutter_yboard_sdk
-	url = git@github.com:qiuliw/flutter_yboard_sdk.git
